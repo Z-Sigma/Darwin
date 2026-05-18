@@ -1,0 +1,29 @@
+# Core Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environments & Secrets
+.env
+venv/
+.venv/
+
+# Darwin Operational Data
+darwin.db
+darwin.db-journal
+darwin_workspace_*/
+.darwin_worker/
+darwin_results.json
+
+# Generated Artifacts
+search_summary.md
+WORKER_REPORT.md
+WORKLOG.md
+goal*.md
+url-shortener/
+
+# IDEs
+.vscode/
+.idea/
+
+DARWIN_blueprint.md
