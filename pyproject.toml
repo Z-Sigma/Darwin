@@ -1,0 +1,27 @@
+[project]
+name = "darwin"
+version = "0.1.0"
+description = "Dynamic Autonomous Recursive Workflow for Intelligent Engineering"
+dependencies = [
+    "tree-sitter",
+    "tree-sitter-python",
+    "networkx",
+    "docker",
+    "pydantic",
+    "optuna",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "sqlalchemy",
+    "python-dotenv",
+    "openai",
+    "jinja2",
+    "pyyaml"
+]
+
+[project.optional-dependencies]
+browser = ["playwright"]
+worker = ["playwright"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
